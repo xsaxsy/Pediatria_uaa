@@ -20,3 +20,34 @@ export async function buscarUsuarioPorCorreo(correo) {
 
     return resultado[0] ?? null;
 }
+
+//Aqui estamos registrando al alumno nuevo
+export async function crearUsuarioAlumno(nombre, correo, passwordHash){
+    const resultado = await sql`
+        INSERT INTO usuario (
+            id_rol,
+            id_grupo,
+            nombre,
+            correo,
+            password_hash,
+            activo
+        )
+        VALUES (
+            (SELECT id_rol FROM rol WHERE nombre = 'Alumno'),
+            NULL,
+            ${nombre},
+            ${correo.trim().toLowerCase()},
+            ${passwordHash},
+            TRUE
+        )
+        RETURNING
+            id_usuario,
+            id_rol,
+            id_grupo,
+            nombre,
+            correo,
+            activo
+    `;
+
+    return resultado[0] ?? null;
+}

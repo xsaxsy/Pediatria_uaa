@@ -124,6 +124,13 @@ body {
     margin-left: 4px;
     color: #216ed0;
     font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.registro-login a:hover {
+    color: #1d62c2;
+    text-decoration: underline;
 }
 
 /* Adaptación para celulares */

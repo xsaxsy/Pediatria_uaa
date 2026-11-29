@@ -1,0 +1,141 @@
+/* Formulario de registro */
+
+#form-register {
+    width: 100%;
+}
+
+#form-register label {
+    display: block;
+    margin: 18px 0 8px;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+#form-register input {
+    display: block;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px;
+    border: 1px solid #cbd9ea;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+#form-register input:focus {
+    outline: 2px solid #8bbcff;
+    border-color: #367ee8;
+}
+
+/* Campo de correo institucional */
+
+.campo-correo {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 46px;
+    padding: 0 12px;
+    border: 1px solid #cbd9ea;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 1rem;
+}
+
+.campo-correo:focus-within {
+    outline: 2px solid #8bbcff;
+    border-color: #367ee8;
+}
+
+.prefijo-correo,
+.dominio-correo {
+    color: #7185a0;
+    white-space: nowrap;
+    user-select: none;
+}
+
+#form-register #matricula {
+    width: 6ch;
+    min-width: 0;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    outline: none;
+    color: #23436b;
+    background: transparent;
+    font-variant-numeric: tabular-nums;
+}
+
+#form-register #matricula:focus {
+    outline: none;
+}
+
+.ayuda-correo {
+    display: block;
+    margin-top: 8px;
+    font-size: 0.8rem;
+    color: #7185a0;
+}
+
+/* Botón de registro */
+
+#btn-register {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #2879e8;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#btn-register:hover {
+    background: #1d62c2;
+}
+
+#btn-register:focus-visible {
+    outline: 3px solid #8bbcff;
+    outline-offset: 3px;
+}
+
+#btn-register:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+/* Contenedor de contraseña */
+
+#form-register .campo-password {
+    position: relative;
+    width: 100%;
+}
+
+#form-register .campo-password input {
+    width: 100%;
+    padding-right: 45px;
+    box-sizing: border-box;
+}
+
+/* Botón para mostrar contraseña */
+
+#form-register .toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+
+    background: transparent;
+    border: none;
+    padding: 4px;
+    margin: 0;
+    width: auto;
+
+    color: #64748b;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+#form-register .toggle-password:hover {
+    background: transparent;
+    color: #2879e8;
+}
