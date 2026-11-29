@@ -14,7 +14,7 @@ export async function buscarUsuarioPorCorreo(correo) {
         FROM usuario u
         INNER JOIN rol r
             ON r.id_rol = u.id_rol
-        WHERE u.correo = ${correo}
+        WHERE LOWER(u.correo) = LOWER(${correo.trim()})
         LIMIT 1
     `;
 
