@@ -46,6 +46,10 @@
     {
       "source": "/services/:path*",
       "destination": "/src/frontend/services/:path*"
+    },
+    {
+      "source": "/registro",
+      "destination": "src/frontend/pages/register.html"
     }
   ]
 }
