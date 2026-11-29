@@ -20,6 +20,10 @@
   ],
   "rewrites": [
     {
+      "source": "/api/auth/:action",
+      "destination": "/api/auth?action=:action"
+    },
+    {
       "source": "/",
       "destination": "/src/frontend/pages/login.html"
     },
@@ -49,7 +53,7 @@
     },
     {
       "source": "/registro",
-      "destination": "src/frontend/pages/register.html"
+      "destination": "/src/frontend/pages/register.html"
     }
   ]
 }
